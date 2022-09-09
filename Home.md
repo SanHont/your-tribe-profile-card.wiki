@@ -19,7 +19,12 @@ Zo heb ik op de achtergrond vallende sneeuwvlokjes toegevoegd en zit er om mijn 
 Bij de sneeuwvlokjes heb ik ook nog gebruik gemaakt van wat javascript.
 
 ## W1 - Visuele hiërarchie 
-In de workshops hadden we ook uitleg gekregen over hoe je het beste kleuren en vormen kunt gebruiken om de aandacht ergens naartoe te kunnen trekken. We moesten schetsen maken waarop je liet zien hoe je graag je kaartje er uit wou laten zien. Ik heb een aantal schetsen gemaakt met hoe ik graag wou dat mijn visitekaartje er uit zou gaan zien en uiteindelijk lijkt het er al best wel op.
+In de workshops hadden we ook uitleg gekregen over hoe je het beste kleuren en vormen kunt gebruiken om de aandacht ergens naartoe te kunnen trekken. We moesten schetsen maken waarop je liet zien hoe je graag je kaartje er uit wou laten zien.
+ 
+![MicrosoftTeams-image](https://user-images.githubusercontent.com/112860052/189335328-7386732e-5a60-4636-9699-ffd5e7ad7be0.png)
+
+
+Ik heb een aantal schetsen gemaakt met hoe ik graag wou dat mijn visitekaartje er uit zou gaan zien en uiteindelijk lijkt het er al best wel op.
 
 
 ## W1 - Feedback
