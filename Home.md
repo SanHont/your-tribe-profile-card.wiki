@@ -6,7 +6,20 @@ Ik wist nog helemaal niks van deze opleiding of hoe het werkt met het gebruiken 
 En hoe het werkt met de format van de code, dus dat je goed moet opletten waar je wat neerzet zodat je er een beetje mee kan spelen op welke plek iets te voorschijn komt.
 
 ## W1 - CSS Basics
+Van CSS wist ik ook nog niet veel, ik heb geëxperimenteerd met het veranderen van vormen, kleuren posities etc. ik heb ook wat animaties in mijn code gekregen door het gebruiken van @keyframes. 
+
+![image](https://user-images.githubusercontent.com/112860052/189334234-4e24c5f5-5a43-402b-b92f-e92ca31783b8.png)
+
+
+Zo heb ik op de achtergrond vallende sneeuwvlokjes toegevoegd en zit er om mijn visite kaartje zelf ook een gekleurd randje die een soort pulsende beweging maakt. 
+
+![image](https://user-images.githubusercontent.com/112860052/189334096-f5bd3b1e-3580-479b-aad6-69e586ff1659.png)
+
+
+Bij de sneeuwvlokjes heb ik ook nog gebruik gemaakt van wat javascript.
 
 ## W1 - Visuele hiërarchie 
+In de workshops hadden we ook uitleg gekregen over hoe je het beste kleuren en vormen kunt gebruiken om de aandacht ergens naartoe te kunnen trekken. We moesten schetsen maken waarop je liet zien hoe je graag je kaartje er uit wou laten zien. Ik heb een aantal schetsen gemaakt met hoe ik graag wou dat mijn visitekaartje er uit zou gaan zien en uiteindelijk lijkt het er al best wel op.
+
 
 ## W1 - Feedback
