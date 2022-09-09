@@ -18,6 +18,10 @@ Zo heb ik op de achtergrond vallende sneeuwvlokjes toegevoegd en zit er om mijn 
 
 Bij de sneeuwvlokjes heb ik ook nog gebruik gemaakt van wat javascript.
 
+Een van de CSS selectors waarmee ik heb gewerkt zijn classes, hiermee geef je style aan een bepaalde groep uit je html bestand. Bijvoorbeeld een class uit je html file kan je vorm geven door het in je css file te bewerken. En andere selector waarmee ik heb gewerkt was het * sterretje. Dit betekend dat alles wat er in het bestand staat hierdoor wordt beinvloed.
+
+
+
 ## W1 - Visuele hiërarchie 
 In de workshops hadden we ook uitleg gekregen over hoe je het beste kleuren en vormen kunt gebruiken om de aandacht ergens naartoe te kunnen trekken. We moesten schetsen maken waarop je liet zien hoe je graag je kaartje er uit wou laten zien.
  
