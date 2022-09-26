@@ -30,5 +30,25 @@ In de workshops hadden we ook uitleg gekregen over hoe je het beste kleuren en v
 
 Ik heb een aantal schetsen gemaakt met hoe ik graag wou dat mijn visitekaartje er uit zou gaan zien en uiteindelijk lijkt het er al best wel op.
 
+![MicrosoftTeams-image (2)](https://user-images.githubusercontent.com/112860052/192269942-e2772cad-5e8b-4d5a-9541-0b7fc0fe0619.png)
+Bij deze schets ging ik kijken wat voor beeld het zou maken als je de verschillende onderwerpen onder elkaar zou zetten als een soort lijst en als je de naam wat groter zou maken.
+
+![MicrosoftTeams-image (3)](https://user-images.githubusercontent.com/112860052/192269910-f43e9c0d-5b46-4186-b5dc-e90c9a213ab6.png)
+In deze schets was mijn idee om door middel van buttons door de pagina's heen te gaan. Dus dat wanneer je op een knop drukt je bij de volgende pagina komt met daarop een ander onderwerp. En om gebruik te maken van ronde vormen aangezien ik nog niet echt met ronde vormen gewerkt heb.
+
+![MicrosoftTeams-image (4)](https://user-images.githubusercontent.com/112860052/192269963-efc7cbfc-abcd-4077-8906-31b201445344.png)
+Hier had ik er over na gedacht of het misschien zou schelen als ik in plaats van tekst gebruik zou maken van foto's. Voor als je niet weet hoe iets heet of hoe het er uit ziet wat ik noem. Dan is het handig als je er een beeld bij krijgt.
+
+![MicrosoftTeams-image (5)](https://user-images.githubusercontent.com/112860052/192269986-25ab029d-f88a-41d4-b331-1b637581117e.png)
+Bij deze schets en de volgende schets wou ik even kijken wat het effect zou zijn als ik de naam (h1) boven of onder aan mijn visite kaartje zou zetten. Wat het zou doen met de aandacht als er een grote letters boven of onder aan een kaartje staat.
+
+![MicrosoftTeams-image (6)](https://user-images.githubusercontent.com/112860052/192270009-04682623-86d0-4c25-8d0e-72f0bf9605d9.png)
+Bij deze schets en de schets hier boven wou ik even kijken wat het effect zou zijn als ik de naam (h1) boven of onder aan mijn visite kaartje zou zetten. Wat het zou doen met de aandacht als er een grote letters boven of onder aan een kaartje staat.
+
+![MicrosoftTeams-image (7)](https://user-images.githubusercontent.com/112860052/192270022-cf81a161-9fcc-4534-b480-d2862bda56f7.png)
+Hier keek ik wat het doet met het design als ik een foto op de achtergrond (onderaan) zou zetten en een langwerpig ovaal zou gebruiken en de informatie onder elkaar zou zetten. Dat je van boven naar beneden leest.
+
+![MicrosoftTeams-image (8)](https://user-images.githubusercontent.com/112860052/192270047-b9d1ef47-5e82-4701-9f00-c493013a5095.png)
+Ik vond het wel leuk om een beetje een gekke vorm te gebruiken voor het kaartje, in dit geval een soort van vlek vorm, waarin ik ook niet een paar punten gebruik maar echt een stukje tekst schrijf alsof het een soort alinea is.
 
 ## W1 - Feedback
